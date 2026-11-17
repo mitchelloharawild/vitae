@@ -13,3 +13,4 @@
 ^CRAN-SUBMISSION$
 ^revdep$
 ^LICENSE\.md$
+^pkgdown$
